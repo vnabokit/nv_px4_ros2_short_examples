@@ -41,5 +41,6 @@ source install/setup.bash
 | Package | Description |
 |---|---|
 | [takeoff_hold_land_2_sitl](src/takeoff_hold_land_2_sitl/README.md) | Two drones take off concurrently, hold altitude, then land and disarm |
+| [two_trajects_2_sitl](src/two_trajects_2_sitl/README.md) | Two drones fly different multi-segment trajectories with yaw rotation, then land and disarm |
 
 Each package README contains its own run instructions.

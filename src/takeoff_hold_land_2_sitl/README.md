@@ -1,3 +1,5 @@
+> Created with [Claude Code](https://claude.ai/code)
+
 # takeoff_hold_land_2_sitl
 
 ROS 2 node that controls two PX4 SITL drones concurrently via offboard control.
