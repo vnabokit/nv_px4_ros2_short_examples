@@ -1,0 +1,5 @@
+repositories:
+  src/px4_msgs:
+    type: git
+    url: https://github.com/PX4/px4_msgs.git
+    version: release/1.15   # must match your PX4 firmware — change to release/1.14 if on PX4 v1.14
